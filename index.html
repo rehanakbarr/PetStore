@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Add in <head> -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&family=Poppins:wght@400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="navbar">
+
+            <!-- Logo -->
+            <div class="logo">
+                🐾 <span>PetStore</span>
+            </div>
+
+            <!-- Navigation Menu -->
+            <!-- Navigation Menu with Paw Icon -->
+            <nav class="nav-links" id="navLinks">
+                <i class="fa-solid fa-paw paw-icon"></i>
+                <a href="index.html">Home</a>
+                <a href="#products">Products</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+
+            <!-- CTA button -->
+            <a href="#products" class="cta-btn">Shop Now</a>
+
+            <!-- Hamburger Menu (for mobile) -->
+            <div class="hamburger" id="hamburger">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <!-- ===============================
+     HERO SECTION (Cartoon/Illustration vibe)
+     =============================== -->
+    <section class="hero" id="hero">
+        <div class="hero-inner">
+
+            <!-- Left: Text/CTA -->
+            <div class="hero-content">
+                <h1 class="hero-title">Caring for Pets, Loving for Life</h1>
+                <p class="hero-subtitle">
+                    Your trusted local store for wholesome food, playful toys, and happy tails.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="#products" class="btn btn-primary">Shop Now</a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+            </div>
+
+            <!-- Right: Illustration (inline open-source–style SVG crafted for this demo) -->
+            <div class="hero-illustration" aria-hidden="true">
+                <!-- Simple friendly pet illustration (dog + cat) using our Teal + Coral palette -->
+                <svg viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg" role="img"
+                    aria-label="Cartoon dog and cat illustration">
+                    <!-- Background circle -->
+                    <circle cx="220" cy="180" r="140" fill="#E6FFFB" />
+
+                    <!-- Dog body -->
+                    <ellipse cx="165" cy="230" rx="70" ry="55" fill="#0D9488" />
+                    <!-- Dog head -->
+                    <circle cx="125" cy="180" r="42" fill="#0D9488" />
+                    <!-- Dog ears -->
+                    <ellipse cx="102" cy="150" rx="14" ry="20" fill="#0B7E75" />
+                    <ellipse cx="148" cy="150" rx="14" ry="20" fill="#0B7E75" />
+                    <!-- Dog face details -->
+                    <circle cx="112" cy="175" r="6" fill="#1E293B" />
+                    <circle cx="138" cy="175" r="6" fill="#1E293B" />
+                    <!-- <path d="M130 195 q-8 8 -16 0" stroke="#1E293B" stroke-width="3" fill="none"
+                        stroke-linecap="round" /> -->
+                    <circle cx="125" cy="186" r="5" fill="#F87171" />
+                    <!-- Dog tail -->
+                    <path d="M230 215 q25 -15 40 10" stroke="#0D9488" stroke-width="12" fill="none"
+                        stroke-linecap="round" />
+
+                    <!-- Cat body -->
+                    <ellipse cx="265" cy="240" rx="65" ry="48" fill="#F87171" />
+                    <!-- Cat head -->
+                    <circle cx="305" cy="195" r="36" fill="#F87171" />
+                    <!-- Cat ears -->
+                    <path d="M288 175 l-12 -18 l18 8 z" fill="#E45E5E" />
+                    <path d="M322 175 l12 -18 l-18 8 z" fill="#E45E5E" />
+                    <!-- Cat face details -->
+                    <circle cx="295" cy="190" r="5" fill="#1E293B" />
+                    <circle cx="315" cy="190" r="5" fill="#1E293B" />
+                    <path d="M309 200 q-6 6 -12 0" stroke="#1E293B" stroke-width="3" fill="none"
+                        stroke-linecap="round" />
+                    <!-- Cat whiskers -->
+                    <path d="M290 195 h-16" stroke="#1E293B" stroke-width="2" />
+                    <path d="M290 201 h-18" stroke="#1E293B" stroke-width="2" />
+                    <path d="M320 195 h16" stroke="#1E293B" stroke-width="2" />
+                    <path d="M320 201 h18" stroke="#1E293B" stroke-width="2" />
+                    <!-- Cat tail -->
+                    <path d="M210 245 q-20 40 30 45" stroke="#F87171" stroke-width="12" fill="none"
+                        stroke-linecap="round" />
+
+                    <!-- Ground oval -->
+                    <ellipse cx="210" cy="300" rx="150" ry="18" fill="#D1FAF5" />
+                    <!-- Decorative paw prints -->
+                    <g fill="#0D9488" opacity="0.18">
+                        <circle cx="60" cy="80" r="8" />
+                        <circle cx="50" cy="70" r="4" />
+                        <circle cx="70" cy="70" r="4" />
+                        <circle cx="55" cy="58" r="4" />
+                        <circle cx="65" cy="58" r="4" />
+                    </g>
+                    <g fill="#F87171" opacity="0.18">
+                        <circle cx="360" cy="60" r="8" />
+                        <circle cx="350" cy="50" r="4" />
+                        <circle cx="370" cy="50" r="4" />
+                        <circle cx="355" cy="38" r="4" />
+                        <circle cx="365" cy="38" r="4" />
+                    </g>
+                </svg>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Featured Products Section -->
+    <section class="featured-products" id="products">
+        <div class="container">
+            <h2>Our Best Picks 🐾</h2>
+            <p class="subtitle">Quality food, toys, and essentials for your beloved pets.</p>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1714068691210-073dc52c6c1d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Dog Food">
+                    </div>
+                    <h3>Premium Dog Food</h3>
+                    <p class="price">$25</p>
+                    <button class="cta-btn2">View Details</button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1585837575652-267c041d77d4?q=80&w=895&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Cat Toy">
+                    </div>
+                    <h3>Interactive Cat Toy</h3>
+                    <p class="price">$15</p>
+                    <button class="cta-btn2">View Details</button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1628428988999-714933015bf2?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Bird Cage">
+                    </div>
+                    <h3>Modern Bird Cage</h3>
+                    <p class="price">$45</p>
+                    <button class="cta-btn2">View Details</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1573682127988-f67136e7f12a?q=80&w=874&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Pet Bed">
+                    </div>
+                    <h3>Cozy Pet Bed</h3>
+                    <p class="price">$30</p>
+                    <button class="cta-btn2">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImage" src="" alt="Product">
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <p class="modal-price" id="modalPrice"></p>
+            <a id="contactBtn" href="mailto:store@example.com" class="contact-btn">Contact to Buy</a>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="subtitle">We don’t just sell products — we care for your pets too!</p>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <img src="assets/pet_grooming.png" alt="Pet Grooming">
+                    <h3>Pet Grooming</h3>
+                    <p>Keep your pets looking fresh and happy with our professional grooming.</p>
+                    <a href="#contact" class="btn">Book Now</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <img src="assets/pet-clinic.png" alt="Veterinary Care">
+                    <h3>Veterinary Care</h3>
+                    <p>Trusted and professional veterinary checkups and treatments for your furry friends.</p>
+                    <a href="#contact" class="btn">Book Now</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <img src="assets/pet-training.png" alt="Pet Training">
+                    <h3>Pet Training</h3>
+                    <p>Expert training programs for obedience, behavior, and fun tricks!</p>
+                    <a href="#contact" class="btn">Book Now</a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <img src="assets/pet-adoption.png" alt="Pet Adoption">
+                    <h3>Pet Adoption</h3>
+                    <p>Find your perfect companion and give a pet a loving forever home.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== TESTIMONIAL SECTION ================== -->
+    <section class="testimonials" id="testimonials">
+        <h2>What Our Customers Say</h2>
+
+        <!-- Spotlight testimonial -->
+        <div class="testimonial-spotlight fade" id="testimonial-spotlight">
+            <img id="testimonial-photo" src="" alt="User">
+            <blockquote id="testimonial-quote"></blockquote>
+            <p id="testimonial-meta"></p>
+        </div>
+
+        <!-- Avatar rail -->
+        <div class="testimonial-avatars" id="testimonial-avatars">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User 1"
+                data-quote="This pet store is amazing! My puppy loves the toys." data-meta="— Sarah J., Dog Owner">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User 2"
+                data-quote="Great products and fast delivery. Highly recommend!" data-meta="— Mark R., Cat Owner">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User 3"
+                data-quote="Lovely customer service and adorable accessories." data-meta="— Emma K., Bird Enthusiast">
+            <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="User 4"
+                data-quote="Best pet store in town! Always coming back." data-meta="— Alex W., Dog Trainer">
+        </div>
+    </section>
+
+    <!-- ================== ABOUT US (Playful & Visual) ================== -->
+    <section id="about" class="about-section">
+        <div class="container about-inner">
+
+            <!-- LEFT: Story / Timeline -->
+            <div class="about-left">
+                <h2 class="about-title">Our Story — PetStore in Paw-steps 🐾</h2>
+                <p class="about-lead">Born from a love for pets, we grew from a tiny market stall into your neighborhood
+                    pet hub — food, grooming, care, and community.</p>
+
+                <!-- Spotlight detail -->
+                <div class="about-story-detail visible" id="storyDetail">
+                    <h3 id="storyTitle">2016 — Humble Beginnings</h3>
+                    <p id="storyText">We started as a weekend stall selling homemade treats and quick toys. Our passion
+                        for pet wellbeing quickly attracted local pet parents.</p>
+                </div>
+
+                <!-- Timeline / Milestone rail -->
+                <div class="about-rail" aria-label="Company milestones">
+                    <div class="about-steps" id="aboutSteps">
+                        <!-- Step button: data-title & data-text control the spotlight -->
+                        <button class="about-step active" aria-pressed="true" data-title="2016 — Humble Beginnings"
+                            data-text="We started as a weekend stall selling homemade treats and quick toys. Our passion for pet wellbeing quickly attracted local pet parents.">
+                            <span class="step-emoji">🐾</span>
+                            <span class="step-label">2016</span>
+                        </button>
+
+                        <button class="about-step" data-title="2018 — First Store"
+                            data-text="We opened our first shop — with a small grooming corner. People loved the personalized care and quality products.">
+                            <span class="step-emoji">🏬</span>
+                            <span class="step-label">2018</span>
+                        </button>
+
+                        <button class="about-step" data-title="2020 — Community & Growth"
+                            data-text="We started adoption drives and free training sessions. Our community grew — so did our services.">
+                            <span class="step-emoji">❤️</span>
+                            <span class="step-label">2020</span>
+                        </button>
+
+                        <button class="about-step" data-title="2023 — Today & Beyond"
+                            data-text="Today we serve thousands of happy pets with curated products, expert grooming, and heart-first service — and we keep learning.">
+                            <span class="step-emoji">🚀</span>
+                            <span class="step-label">2023</span>
+                        </button>
+                    </div> <!-- .about-steps -->
+                </div> <!-- .about-rail -->
+            </div> <!-- .about-left -->
+
+
+            <!-- RIGHT: Fun Facts + Meet the Team -->
+            <aside class="about-right">
+                <!-- Fun Facts -->
+                <div class="fun-facts">
+                    <h4>Fun Facts</h4>
+                    <div class="facts-grid">
+                        <div class="fact">
+                            <div class="num" data-target="5000">0</div>
+                            <p>Happy Pets</p>
+                        </div>
+                        <div class="fact">
+                            <div class="num" data-target="1200">0</div>
+                            <p>Products</p>
+                        </div>
+                        <div class="fact">
+                            <div class="num" data-target="1500">0</div>
+                            <p>Groomings</p>
+                        </div>
+                        <div class="fact">
+                            <div class="num" data-target="8">0</div>
+                            <p>Years</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meet the Team -->
+                <div class="team">
+                    <h4>Meet the Team</h4>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Owner">
+                            <h5>Alex</h5>
+                            <p class="muted">Founder & Pet Lover</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Groomer">
+                            <h5>Olivia</h5>
+                            <p class="muted">Head Groomer</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Trainer">
+                            <h5>John</h5>
+                            <p class="muted">Trainer & Care</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+        </div> <!-- .container -->
+    </section>
+    <!-- ================== END ABOUT US ================== -->
+
+    <!-- ================== CONTACT SECTION (Mascot-Assisted) ================== -->
+    <section id="contact" class="contact-band" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+            <!-- Illustration column -->
+            <figure class="contact-illustration" aria-hidden="true">
+                <!-- CC0 SVG hosted on SVG Repo -->
+                <img class="pet-hello-svg" src="assets/pet_hello.svg" alt="Happy cartoon dog waving hello" width="760"
+                    height="620" loading="lazy" />
+            </figure>
+
+            <!-- Form column -->
+            <div class="contact-card">
+                <h2 id="contact-title" class="contact-title">Say hello — we’d love to meet your pet!</h2>
+                <p class="contact-tagline">Questions about food, toys, grooming or adoptions? Drop us a line.</p>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <label for="c-name">Your name</label>
+                        <input id="c-name" name="name" type="text" placeholder="Jane Petlover" required />
+                    </div>
+
+                    <div class="form-row">
+                        <label for="c-email">Email</label>
+                        <input id="c-email" name="email" type="email" placeholder="you@example.com" required />
+                    </div>
+
+                    <div class="form-row">
+                        <label for="c-topic">Topic</label>
+                        <select id="c-topic" name="topic">
+                            <option>General inquiry</option>
+                            <option>Product question</option>
+                            <option>Grooming appointment</option>
+                            <option>Adoption info</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="c-message">Message</label>
+                        <textarea id="c-message" name="message" rows="5" placeholder="Tell us how we can help…"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-teal"> <span class="paw">🐾</span> Send message</button>
+                    <p id="contact-feedback" class="contact-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== END CONTACT SECTION ================== -->
+
+
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer" id="footer" aria-labelledby="footer-title">
+        <!-- Decorative wavy divider (handled in CSS via ::before) -->
+
+        <div class="container footer-grid">
+            <!-- Brand & Newsletter -->
+            <section class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-paw" aria-hidden="true">🐾</span>
+                    <h2 id="footer-title">PetStore</h2>
+                </div>
+                <p class="footer-tagline">Good things happen when pets are happy. Treats, toys, grooming & care—locally
+                    loved.</p>
+
+                <form id="newsletter-form" class="newsletter" novalidate>
+                    <label for="nl-email" class="sr-only">Email address</label>
+                    <input type="email" id="nl-email" placeholder="Your email address" required />
+                    <button type="submit" class="btn-newsletter">Subscribe</button>
+                </form>
+
+                <p class="newsletter-note">We send only useful updates. No spam, ever.</p>
+                <div class="footer-social" aria-label="Social links">
+                    <a href="#" aria-label="Instagram" class="social-link" title="Instagram">
+                        <!-- simple inline icon -->
+                        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                            <path
+                                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"
+                                fill="currentColor" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="social-link" title="Facebook">
+                        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                            <path d="M13 22v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4z"
+                                fill="currentColor" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="TikTok" class="social-link" title="TikTok">
+                        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                            <path
+                                d="M21 8.5a6.8 6.8 0 0 1-4.5-1.7V16a6 6 0 1 1-6-6 6.4 6.4 0 0 0-.8 3.1 2.9 2.9 0 1 0 2.9 2.9V2h3.4a6.8 6.8 0 0 0 4 3.6V8.5z"
+                                fill="currentColor" />
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Quick Links -->
+            <nav class="footer-col" aria-label="Quick links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#products">Our Best Picks</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Help / Support -->
+            <nav class="footer-col" aria-label="Help and support">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Grooming FAQs</a></li>
+                    <li><a href="#">Adoption Partners</a></li>
+                    <li><a href="#">Care Guides</a></li>
+                    <li><a href="#">Privacy & Terms</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hours & Contact -->
+            <section class="footer-col">
+                <h3>Visit & Contact</h3>
+                <ul class="hours">
+                    <li><span>Mon–Sat</span><b>10:00 – 20:00</b></li>
+                    <li><span>Sunday</span><b>Closed</b></li>
+                </ul>
+                <p class="footer-contact">
+                    <a href="https://maps.google.com" target="_blank" rel="noopener">123 Pet Lane, YourCity</a><br>
+                    <a href="tel:+923001234567">+92 300 1234567</a><br>
+                    <a href="mailto:hello@petstore.example">hello@petstore.example</a>
+                </p>
+            </section>
+        </div>
+
+        <!-- Legal bar -->
+        <div class="footer-legal">
+            <p>© <span id="year"></span> PetStore — All rights reserved.</p>
+        </div>
+
+        <!-- Back to top button -->
+        <button id="backToTop" class="back-to-top" aria-label="Back to top">🐾</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
