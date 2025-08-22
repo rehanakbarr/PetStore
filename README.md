@@ -77,8 +77,7 @@ Backend (Flask, Node.js, PHP, etc.)
 
 ## 🌐 Live Demo
 
-👉 [View Demo Site](https://your-petstore-demo.netlify.app) (replace
-with your live link)
+👉 [View Demo Site](https://petstore-demo.netlify.app/)
 
 ------------------------------------------------------------------------
 
